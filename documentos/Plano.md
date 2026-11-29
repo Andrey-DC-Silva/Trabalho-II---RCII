@@ -27,8 +27,8 @@ Máscara: `255.255.0.0`
 - Gateway: `172.16.0.1`
 - DNS: `172.16.0.1`
 - Broadcast: `172.16.255.255`
-- Faixa DHCP: `172.16.1.100–172.16.1.200`
-- IP reservado do cliente: `172.16.1.50`
+- Faixa DHCP: `172.16.0.100–172.16.0.200`
+- IP reservado do cliente: `172.16.0.50`
 
 ## 3. Configuração das VMs
 - **Infra:** Adaptador 1 em NAT e Adaptador 2 em rede interna (`redeint`)
