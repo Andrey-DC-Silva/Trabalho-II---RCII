@@ -3,10 +3,9 @@
 
 **Domínio:** `g07rc2.com.br`
 **Sistema:** Debian
-**Ambiente:** VirtualBox ou similar
+**Ambiente:** VirtualBox
 
 ## 1. Estrutura do projeto
-
 O projeto utiliza três máquinas virtuais:
 
 - **Servidor de infraestrutura:** responsável por NAT, DHCP, DNS, SSH e Apache
@@ -14,7 +13,6 @@ O projeto utiliza três máquinas virtuais:
 - **Cliente:** utiliza os serviços disponibilizados pelos servidores
 
 ## 2. Plano de endereçamento
-
 Rede interna: `172.16.0.0/16`
 Máscara: `255.255.0.0`
 
@@ -26,7 +24,6 @@ Máscara: `255.255.0.0`
 | Cliente         | Interna   | DHCP        |
 
 **Configurações da rede:**
-
 - Gateway: `172.16.0.1`
 - DNS: `172.16.0.1`
 - Broadcast: `172.16.255.255`
@@ -34,13 +31,11 @@ Máscara: `255.255.0.0`
 - IP reservado do cliente: `172.16.1.50`
 
 ## 3. Configuração das VMs
-
 - **Infra:** Adaptador 1 em NAT e Adaptador 2 em rede interna (`redeint`)
 - **E-mail:** uma interface na rede interna
 - **Cliente:** uma interface na rede interna
 
 ## 4. Servidor de infraestrutura
-
 | Serviço | Função                           |
 | ------- | -------------------------------- |
 | NAT     | Compartilhar o acesso à Internet |
@@ -52,7 +47,6 @@ Máscara: `255.255.0.0`
 | CA      | Autoridade certificadora local   |
 
 ### DNS
-
 - Domínio: `g07rc2.com.br`
 - `infra.g07rc2.com.br` → `172.16.0.1`
 - `mail.g07rc2.com.br` → `172.16.0.2`
@@ -60,7 +54,6 @@ Máscara: `255.255.0.0`
 - Zona reversa: `16.172.in-addr.arpa`
 
 ### DHCP
-
 Deve fornecer:
 - Endereço IP
 - Máscara de rede
@@ -70,7 +63,6 @@ Deve fornecer:
 - Reserva de IP por MAC
 
 ## 5. Servidor de e-mail
-
 Endereço IP: `172.16.0.2`
 
 | Serviço | Software | Função              |
@@ -81,7 +73,6 @@ Endereço IP: `172.16.0.2`
 Domínio de e-mail: `g07rc2.com.br`.
 
 ## 6. Cliente
-
 Deve possuir:
 - Navegador Web
 - Cliente de e-mail
@@ -89,7 +80,6 @@ Deve possuir:
 - Configuração automática via DHCP
 
 ## 7. Ordem de configuração
-
 1. Preparar o servidor de infraestrutura
 2. Configurar interfaces de rede
 3. Configurar roteamento e NAT
