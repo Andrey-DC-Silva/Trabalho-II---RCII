@@ -9,7 +9,7 @@
 
 O projeto utiliza três máquinas virtuais:
 
-- **Servidor de infraestrutura:** responsável por NAT, DHCP, DNS, SSH, Samba e Apache
+- **Servidor de infraestrutura:** responsável por NAT, DHCP, DNS, SSH e Apache
 - **Servidor de e-mail:** responsável por SMTP e IMAP
 - **Cliente:** utiliza os serviços disponibilizados pelos servidores
 
@@ -47,7 +47,6 @@ Máscara: `255.255.0.0`
 | DHCP    | Distribuir IPs automaticamente   |
 | DNS     | Resolver nomes e endereços IP    |
 | SSH     | Administração remota por chave   |
-| Samba   | Compartilhamento de arquivos     |
 | Apache  | Hospedagem de páginas Web        |
 | HTTPS   | Acesso seguro às páginas         |
 | CA      | Autoridade certificadora local   |
