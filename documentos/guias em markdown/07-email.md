@@ -797,3 +797,6 @@ ssh -o PubkeyAuthentication=no aluno@172.16.0.2
 11. `openssl s_client` (993 e 587) e o `Relay access denied`
 12. Persistência: `who -b`, `systemctl is-enabled`, `ss -tlnp`
 13. SSH por chave: entrada sem senha e `Permission denied (publickey)`
+
+
+> Em "documentos/Server mail" temos uma abordegem diferente, que foi a utilizada pelo grupo. Nela usamos um arquivo sh para executar comandos e configurar arquivos
