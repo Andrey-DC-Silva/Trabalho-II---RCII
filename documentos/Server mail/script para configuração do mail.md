@@ -135,21 +135,4 @@ De volta ao terminal do **Servidor de E-mail (`172.16.0.2`)**, acesse como `root
    - O script validará o certificado SSL e configurará automaticamente o Postfix (`main.cf` e `master.cf` com a porta `587` habilitada) e o Dovecot (`/etc/dovecot/conf.d/99-g07rc2.conf`).
    - Quando solicitado pelo comando `adduser`, digite e confirme a senha para as contas **`ana`** e **`bia`**, pressionando **Enter** nos campos opcionais de informações pessoais.
 
----
 
-## Passo 6: Verificação e Evidências para o Relatório
-
-Ao finalizar, o próprio script exibe um resumo de validação. Confirme os seguintes pontos:
-
-- **Serviços ativos:** `postfix` e `dovecot` retornam `active`.
-- **Portas em escuta (`LISTEN`):** `25` (SMTP), `587` (Submission TLS) e `993` (IMAPS).
-- **Socket de autenticação SASL:** `/var/spool/postfix/private/auth` presente com dono `postfix:postfix`.
-
-Para gerar os prints finais de documentação do servidor de e-mail, execute:
-
-```bash
-postconf -n
-doveconf -n
-ss -tlnp
-getent passwd ana bia
-```
